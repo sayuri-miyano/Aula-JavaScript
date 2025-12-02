@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <img class="logo" src="./assets/12147280.gif" alt="logo-converter-GIF">
+    <main>
+        <label>
+            Converter <b>de</b>
+            <select>
+                <option>R$ Real Brasileiro</option>
+                <option>US$ Dólar Americano</option>
+                <option>€ Euro</option>
+                <option>¥ Iene Japonês</option>
+            </select>
+        </label>
+        <label>
+            Converter <b>para</b>
+            <select>
+                <option>R$ Real Brasileiro</option>
+                <option>US$ Dólar Americano</option>
+                <option>€ Euro</option>
+                <option>¥ Iene Japonês</option>
+            </select>
+        </label>
+
+        <label>
+            Valor
+            <input type="number" placeholder="Digite o valor">
+        </label>
+
+        <button>Converter</button>
+        <section>
+            <div class="currency-box">
+                <img class="bandeira-brasil"
+                    src="./assets/brazil-flat-rounded-flag-with-transparent-background-free-png.webp"
+                    alt="Bandeira do Brasil">
+                <p class="currency">Real Brasileiro</p>
+                <p class="currency-value">R$ 0,00</p>
+            </div>
+            <img class="seta-conversao" src="./assets/10233297.png" alt="ícone de seta indicando conversão">
+            <div class="currency-box">
+                <img class="bandeira-usa"
+                    src="./assets/united-states-flat-rounded-flag-icon-with-transparent-background-free-png.webp"
+                    alt="Bandeira do USA" alt="Bandeira dos Estados Unidos">
+                <p class="currency">Dólar Americano</p>
+                <p class="currency-value">US$ 0,00</p>
+            </div>
+        </section>
+    </main>
+
+
+</body>
+
+</html>
